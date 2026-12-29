@@ -1,5 +1,5 @@
 # TopoNTK
-## When Do Higher-Order Interactions Matter for Learning?
+## A Neural Tangent Kernel Theory of Higher-Order Learning
 
 This supplement contains a standalone NumPy/SciPy library, two layers of numerical checks, the experiments and anonymized aggregate results. Work from the extracted directory. The library and the checks of the reported results run offline. No example requires an account or a hosted model.
 

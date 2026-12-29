@@ -1,0 +1,6 @@
+source,scheme,frac,rep,edges,teams,train,n,nonzero,forced,copy,copied,remaining,ls_status,ls_iter,ls_resid,ls_time,zero,mean,history,tree,zero_rule,pruned,rest_tree,rest_pruned,rest_zero,rest_zero_rule,pruned_gain,pruned_mismatch,pruned_p,pruned_d,pruned_solver,pruned_iter,pruned_s,pruned_active
+threads-ask-ubuntu,uniform,0.2,0,31245,10811,6249,24996,0,8742,0.0,8261,16254,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,direct,1,0.020181300002150238,5568
+threads-ask-ubuntu,uniform,0.2,1,31245,10811,6249,24996,0,8844,0.0,8236,16152,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,direct,1,0.01999109997996129,5523
+threads-ask-ubuntu,uniform,0.2,2,31245,10811,6249,24996,0,8922,0.0,8423,16074,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,direct,1,0.020471600000746548,5493
+threads-ask-ubuntu,uniform,0.2,3,31245,10811,6249,24996,0,8864,0.0,8341,16132,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,direct,1,0.019303199980640784,5530
+threads-ask-ubuntu,uniform,0.2,4,31245,10811,6249,24996,0,8885,0.0,8313,16111,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,direct,1,0.020288700005039573,5507

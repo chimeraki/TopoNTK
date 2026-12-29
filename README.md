@@ -1,6 +1,6 @@
 # TopoNTK
 
-## TopoNTK: When Do Higher-Order Interactions Matter for Learning?
+## TopoNTK: A Neural Tangent Kernel Theory of Higher-Order Learning
 
 The [reproducibility package](reproducibility/) contains the TopoNTK implementation, experiments, tests and aggregate results for the revised [preprint](https://arxiv.org/abs/2605.01110). See the [study README](reproducibility/README.md) for data preparation, dependencies and instructions for reproducing the results.
 
